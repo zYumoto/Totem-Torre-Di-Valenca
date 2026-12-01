@@ -16,6 +16,278 @@ products.push(
   {name:'Limonada com hortelã',cat:'Bebidas',price:14,desc:'Limão espremido, água e hortelã fresca.',ingredients:['Limão','Água','Hortelã'],label:'Gelo',opts:['Com gelo','Sem gelo']},
   {name:'Brownie com sorvete',cat:'Sobremesas',price:21,desc:'Brownie de chocolate, sorvete de creme e calda.',ingredients:['Brownie','Sorvete de creme','Calda de chocolate'],label:'Montagem',opts:['Junto','Sorvete separado']}
 );
+products.push(...[
+  {
+    "name": "Frango à parmegiana",
+    "price": 39,
+    "cat": "Pratos",
+    "desc": "Frango empanado com molho de tomate, queijo, arroz e fritas.",
+    "ingredients": [
+      "Frango empanado",
+      "Molho de tomate",
+      "Queijo gratinado",
+      "Arroz",
+      "Batatas fritas"
+    ],
+    "icon": "🍗",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Picanha na chapa",
+    "price": 59,
+    "cat": "Pratos",
+    "desc": "Picanha com arroz, farofa e vinagrete.",
+    "ingredients": [
+      "Picanha",
+      "Arroz",
+      "Farofa",
+      "Vinagrete"
+    ],
+    "icon": "🥩",
+    "label": "Ponto da carne",
+    "opts": [
+      "Mal passado",
+      "Ao ponto",
+      "Bem passado"
+    ]
+  },
+  {
+    "name": "Tilápia grelhada",
+    "price": 45,
+    "cat": "Pratos",
+    "desc": "Tilápia com legumes, arroz e limão.",
+    "ingredients": [
+      "Tilápia",
+      "Legumes",
+      "Arroz",
+      "Limão"
+    ],
+    "icon": "🐟",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Strogonoff de frango",
+    "price": 36,
+    "cat": "Pratos",
+    "desc": "Frango cremoso com arroz e batata palha.",
+    "ingredients": [
+      "Frango grelhado",
+      "Molho cremoso",
+      "Arroz",
+      "Batata palha"
+    ],
+    "icon": "🍛",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Espaguete à bolonhesa",
+    "price": 34,
+    "cat": "Pratos",
+    "desc": "Massa com molho de carne e parmesão.",
+    "ingredients": [
+      "Espaguete",
+      "Carne moída",
+      "Molho de tomate",
+      "Parmesão"
+    ],
+    "icon": "🍝",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Risoto de cogumelos",
+    "price": 42,
+    "cat": "Pratos",
+    "desc": "Arroz arbóreo, cogumelos e parmesão.",
+    "ingredients": [
+      "Arroz arbóreo",
+      "Cogumelos",
+      "Parmesão"
+    ],
+    "icon": "🍄",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Salada Caesar",
+    "price": 29,
+    "cat": "Pratos",
+    "desc": "Alface, frango, croutons e molho Caesar.",
+    "ingredients": [
+      "Alface",
+      "Frango grelhado",
+      "Croutons",
+      "Molho Caesar",
+      "Parmesão"
+    ],
+    "icon": "🥗",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Hambúrguer da casa",
+    "price": 32,
+    "cat": "Pratos",
+    "desc": "Pão, carne, queijo, alface, tomate e molho.",
+    "ingredients": [
+      "Pão",
+      "Hambúrguer",
+      "Queijo",
+      "Alface",
+      "Tomate",
+      "Molho da casa"
+    ],
+    "icon": "🍔",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Calabresa acebolada",
+    "price": 28,
+    "cat": "Porções",
+    "desc": "Calabresa com cebola e limão.",
+    "ingredients": [
+      "Calabresa",
+      "Cebola",
+      "Limão"
+    ],
+    "icon": "🍖",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Iscas de frango",
+    "price": 29,
+    "cat": "Porções",
+    "desc": "Frango crocante com molho da casa.",
+    "ingredients": [
+      "Frango empanado",
+      "Molho da casa"
+    ],
+    "icon": "🍗",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Anéis de cebola",
+    "price": 22,
+    "cat": "Porções",
+    "desc": "Cebola empanada crocante.",
+    "ingredients": [
+      "Cebola",
+      "Empanado",
+      "Molho da casa"
+    ],
+    "icon": "🧅",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Refrigerante",
+    "price": 8,
+    "cat": "Bebidas",
+    "desc": "Refrigerante gelado.",
+    "ingredients": [
+      "Refrigerante"
+    ],
+    "icon": "🥤",
+    "label": "Como prefere?",
+    "opts": [
+      "Gelado",
+      "Sem gelo"
+    ]
+  },
+  {
+    "name": "Água mineral",
+    "price": 6,
+    "cat": "Bebidas",
+    "desc": "Água mineral.",
+    "ingredients": [
+      "Água"
+    ],
+    "icon": "💧",
+    "label": "Como prefere?",
+    "opts": [
+      "Gelado",
+      "Sem gelo"
+    ]
+  },
+  {
+    "name": "Mousse de maracujá",
+    "price": 15,
+    "cat": "Sobremesas",
+    "desc": "Mousse com calda de maracujá.",
+    "ingredients": [
+      "Mousse",
+      "Calda de maracujá"
+    ],
+    "icon": "🍮",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  },
+  {
+    "name": "Combo hambúrguer",
+    "price": 45,
+    "cat": "Combos",
+    "desc": "Hambúrguer da casa, fritas e refrigerante.",
+    "ingredients": [
+      "Pão",
+      "Hambúrguer",
+      "Queijo",
+      "Alface",
+      "Tomate",
+      "Molho da casa",
+      "Batatas fritas",
+      "Refrigerante"
+    ],
+    "icon": "🍔",
+    "label": "Preparo",
+    "opts": [
+      "Preparo padrão",
+      "Acompanhamentos separados"
+    ]
+  }
+]);
+const ingredientIcons={"Contrafilé":"🥩","Batatas fritas":"🍟","Arroz":"🍚","Vinagrete":"🥗","Salada":"🥬","Filé empanado":"🥩","Molho de tomate":"🍅","Queijo gratinado":"🧀","Suco de laranja":"🍊","Pudim de leite":"🍮","Calda de caramelo":"🍯","Frango grelhado":"🍗","Limonada":"🍋","Páprica":"🌶️","Molho da casa":"🥣","Limão":"🍋","Água":"💧","Hortelã":"🌿","Brownie":"🍫","Sorvete de creme":"🍨","Calda de chocolate":"🍫","Frango empanado":"🍗","Picanha":"🥩","Farofa":"🥣","Tilápia":"🐟","Legumes":"🥦","Molho cremoso":"🥣","Batata palha":"🍟","Espaguete":"🍝","Carne moída":"🥩","Parmesão":"🧀","Arroz arbóreo":"🍚","Cogumelos":"🍄","Alface":"🥬","Croutons":"🍞","Molho Caesar":"🥣","Pão":"🍞","Hambúrguer":"🥩","Queijo":"🧀","Tomate":"🍅","Calabresa":"🌭","Cebola":"🧅","Empanado":"🍞","Refrigerante":"🥤","Mousse":"🍮","Calda de maracujá":"🍯"};
+const originalIcons=['🥩','🍝','🍊','🍮','🥩','🍗','🍟','🍋','🍫'];
+function foodIllustration(symbol){return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100"><rect width="160" height="100" rx="12" fill="#302820"/><ellipse cx="80" cy="53" rx="55" ry="40" fill="#e6d8bd"/><ellipse cx="80" cy="53" rx="46" ry="32" fill="#fff3dc"/><text x="80" y="72" text-anchor="middle" font-size="53" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">'+symbol+'</text></svg>');}
+products.forEach((p,i)=>{if(!p.photo)p.photo=foodIllustration(p.icon||originalIcons[i]||'🍽️')});
 const categories=['Pratos','Combos','Porções','Bebidas','Sobremesas'];
 function exclusions(order){
   const names=order.removed.map(i=>products[order.id].ingredients[i]);
@@ -28,7 +300,7 @@ function bag(){
 function ingredientsEditor(){
   return '<fieldset><legend>Ingredientes do item</legend><p class="muted">Retire ou recoloque os componentes. O preço base permanece o mesmo.</p>'+products[draft.id].ingredients.map((name,i)=>{
     const removed=draft.removed.includes(i);
-    return '<div class="spread ingredient"><span class="'+(removed?'excluded':'')+'">'+name+'</span>'+button(removed?'Recolocar':'Tirar','ingredient '+i,'','aria-label="'+(removed?'Recolocar ':'Tirar ')+name+'"')+'</div>';
+    return '<div class="ingredient-card '+(removed?'is-removed':'')+'"><img class="ingredient-photo" src="'+foodIllustration(ingredientIcons[name]||'🍽️')+'" alt=""><div class="ingredient-name"><strong class="'+(removed?'excluded':'')+'">'+name+'</strong><small>'+(removed?'Retirado':'Incluído no prato')+'</small></div>'+button(removed?'＋ Recolocar':'− Tirar','ingredient '+i,'ingredient-toggle','aria-pressed="'+removed+'" aria-label="'+(removed?'Recolocar ':'Tirar ')+name+'"')+'</div>';
   }).join('')+(draft.removed.length===products[draft.id].ingredients.length?'<p role="status">Mantenha pelo menos um ingrediente para adicionar o item.</p>':'')+'</fieldset>';
 }
 const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
@@ -76,7 +348,7 @@ function render(){
  html=title('Cardápio','Escolha seu prato','Toque no item para ver as opções.')+'<div class="catalog-layout"><section>'+group('Categorias',categories,categories.indexOf(category),'cat')+'<div class="cards">'+products.map((p,i)=>p.cat===category?`<article class="panel">${p.photo?`<img class="food" alt="${p.name}" src="${p.photo}">`:''}<div><div class="tag">${i===0?'Destaque da casa':p.cat}</div><h2>${p.name}</h2><p>${p.desc}</p><strong>${money(p.price)}</strong></div>${button('Escolher '+p.name,'pick '+i,'primary')}</article>`:'').join('')+'</div><div class="actions">'+button('Ver carrinho ('+cart.reduce((n,o)=>n+o.qty,0)+')','cart')+button('Voltar ao início','leave')+'</div></section>'+bag()+'</div>';
  }
  if(screen==='detail'){
- const p=products[draft.id];html=title('Personalização','Personalize seu pedido','Escolha as opções e a quantidade.')+`<div class="panel"><div><h2>${p.name}</h2><p>${p.desc}</p></div>${group(p.label,p.opts,draft.opt,'opt')}${ingredientsEditor()}${p.cat==='Pratos'?group('Adicional',['Sem adicional','Refrigerante + R$ 8'],Number(draft.extra),'extra'):''}<div>Quantidade <span class="muted">(máximo de 5)</span></div><div class="row">${button('−','qty -1','','aria-label="Diminuir quantidade" '+(draft.qty===1?'disabled':''))}<strong class="qty">${draft.qty}</strong>${button('+','qty 1','','aria-label="Aumentar quantidade" '+(draft.qty===5?'disabled':''))}</div><div class="spread line">Subtotal <b class="price">${money(amount(draft))}</b></div></div><div class="actions">${button(editing<0?'Adicionar e revisar pedido':'Salvar alterações','save','primary', draft.removed.length===p.ingredients.length?'disabled title="Mantenha pelo menos um ingrediente"':'')}${button('Voltar',editing<0?'menu':'cart')}</div>`;
+ const p=products[draft.id];html=title('Personalização','Personalize seu pedido','Escolha as opções e a quantidade.')+`<div class="panel"><img class="detail-photo" src="${p.photo}" alt="${p.name}"><div><h2>${p.name}</h2><p>${p.desc}</p></div>${group(p.label,p.opts,draft.opt,'opt')}${ingredientsEditor()}${p.cat==='Pratos'?group('Adicional',['Sem adicional','Refrigerante + R$ 8'],Number(draft.extra),'extra'):''}<div>Quantidade <span class="muted">(máximo de 5)</span></div><div class="row">${button('−','qty -1','','aria-label="Diminuir quantidade" '+(draft.qty===1?'disabled':''))}<strong class="qty">${draft.qty}</strong>${button('+','qty 1','','aria-label="Aumentar quantidade" '+(draft.qty===5?'disabled':''))}</div><div class="spread line">Subtotal <b class="price">${money(amount(draft))}</b></div></div><div class="actions">${button(editing<0?'Adicionar e revisar pedido':'Salvar alterações','save','primary', draft.removed.length===p.ingredients.length?'disabled title="Mantenha pelo menos um ingrediente"':'')}${button('Voltar',editing<0?'menu':'cart')}</div>`;
  }
  if(screen==='cart'){
  html=title('Carrinho e pagamento','Revise seu pedido',cart.length?'Confira os itens antes de seguir para o pagamento.':'Seu carrinho está vazio.');

@@ -356,3 +356,11 @@ dialog { width: min(440px, 92vw); padding: 28px; }
 .excluded {text-decoration:line-through;color:#c7bdb0}
 .changes {font-size:.94rem;color:#f6c88f;margin-top:5px}
 @media(max-width:760px){.catalog-layout{grid-template-columns:1fr}.bag{position:static}}
+
+/* Personalização visual dos ingredientes */
+.ingredient-card{display:grid;grid-template-columns:76px minmax(0,1fr) auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--edge)}
+.ingredient-photo{width:76px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--edge)}
+.ingredient-name{display:grid;gap:3px;overflow-wrap:anywhere}.ingredient-name small{color:#bdb5ab;font-size:13px}.ingredient-card.is-removed .ingredient-photo{opacity:.4;filter:grayscale(1)}
+.ingredient-card.is-removed .ingredient-name small{color:var(--amber)}.ingredient-toggle{min-width:112px}.ingredient-toggle[aria-pressed=true]{background:#352b20;color:#f4b763;border-color:#a67c48;box-shadow:none}
+.detail-photo{width:100%;height:clamp(140px,28vw,260px);object-fit:cover;border-radius:10px}.cards .food[src^="data:"]{object-fit:contain;background:#302820}
+@media(max-width:420px){.ingredient-card{grid-template-columns:54px minmax(0,1fr) auto;gap:8px}.ingredient-photo{width:54px;height:50px}.ingredient-toggle{min-width:0;padding:10px;font-size:14px}}
